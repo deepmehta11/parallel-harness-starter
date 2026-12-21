@@ -6,6 +6,8 @@ Run this example locally in Python 3.12+ with no API key, package install or net
 
 [Join the Parallel Software Factory waitlist for planned hosted cloud workspaces](https://parallelsoftwarefactory.com/?utm_source=github&utm_campaign=harness_starter)
 
+[Download the 30-second illustrated workflow](https://github.com/deepmehta11/parallel-harness-starter/releases/download/v0.1.0/PSF-30s.mp4) · MP4, 6 MB. The video depicts the planned cloud workflow. The code below reproduces the CSV failure locally.
+
 ## Break the export
 
 ```sh
